@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+
+  --color-background: #faf9f7;
+  --color-foreground: #1a1a1a;
+  --color-muted: #f5f4f2;
+  --color-muted-foreground: #6b6b6b;
+  --color-card: #ffffff;
+  --color-card-foreground: #1a1a1a;
+  --color-border: #e5e5e5;
+  --color-input: #e5e5e5;
+  --color-ring: #2d5a27;
+
+  --color-primary: #2d5a27;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f5f4f2;
+  --color-secondary-foreground: #1a1a1a;
+  --color-accent: #e8f5e3;
+  --color-accent-foreground: #2d5a27;
+  --color-destructive: #dc2626;
+  --color-destructive-foreground: #ffffff;
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
